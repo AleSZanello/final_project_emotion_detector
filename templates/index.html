@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emotion Detector</title>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="{{ url_for('static', filename='mywebscript.js') }}"></script>
+</head>
+<body style="background-color: yellow;">
+    <div style="text-align: center;">
+        <h1>Welcome to the Emotion Detector</h1>
+        <br>
+        <textarea id="textToAnalyze" rows="4" cols="50"></textarea>
+        <br><br>
+        <button type="submit" onclick="RunSentimentAnalysis()">Run Emotion Detection</button>
+        <br><br>
+        <div id="system_response"></div>
+    </div>
+</body>
+</html>
